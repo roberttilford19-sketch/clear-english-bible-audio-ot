@@ -2,7 +2,7 @@
 
 This shelf holds the Old Testament half of the **Clear Translation Bible**, read aloud: 46 books, from Genesis to Malachi, in the Catholic order of the full 73-book Bible.
 
-The Clear Translation Bible is a clear-English modernization of the public-domain World English Bible Classic, checked against that base verse by verse. It is not a fresh translation from the Hebrew, Aramaic, and Greek, and it does not claim to be. The readings are DRAFT, awaiting the editor's read-through, and are offered freely for listening.
+The Clear Translation Bible is a clear-English modernization of the public-domain World English Bible Classic, checked against that base verse by verse. It is not a fresh translation from the Hebrew, Aramaic, and Greek, and it does not claim to be. The readings are offered freely for listening.
 
 **Editor:** Robert Tilford.
 **Reader:** Isabella — the voice of Awen, the editor's AI assistant. AI assistance in the preparation of this work is disclosed plainly, here and everywhere the work appears.
